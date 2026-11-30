@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Share preview: only the three user-facing task states. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" fill="none">
+  <defs>
+    <linearGradient id="working-cloud" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#2140F2"/>
+      <stop offset="1" stop-color="#A362E6"/>
+    </linearGradient>
+    <linearGradient id="working-card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EEF2FF"/>
+      <stop offset="1" stop-color="#F8F3FF"/>
+    </linearGradient>
+    <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#22305F" flood-opacity="0.10"/>
+    </filter>
+    <path id="codex-cloud" d="M18.2126 3.57937L13.0132 5.03765C10.7798 5.66407 9.47705 7.98241 10.1035 10.2158L10.9406 13.2006C11.567 15.4341 13.8854 16.7368 16.1188 16.1104L21.3182 14.6521C23.5516 14.0257 24.8543 11.7073 24.2279 9.47393L23.3907 6.4891C22.7643 4.25569 20.446 2.95296 18.2126 3.57937Z M16.5782 9.23162C18.9712 8.56047 20.3669 6.07653 19.6958 3.68358C19.0246 1.29064 16.5407 -0.105142 14.1477 0.566014C11.7548 1.23717 10.359 3.72111 11.0302 6.11406C11.7013 8.507 14.1853 9.90278 16.5782 9.23162Z M19.8189 20.7844C22.2119 20.1132 23.6077 17.6293 22.9365 15.2363C22.2654 12.8434 19.7814 11.4476 17.3885 12.1187C14.9955 12.7899 13.5997 15.2738 14.2709 17.6668C14.9421 20.0597 17.426 21.4555 19.8189 20.7844Z M12.5743 13.4699C14.9673 12.7987 16.363 10.3148 15.6919 7.92187C15.0207 5.52892 12.5368 4.13314 10.1438 4.8043C7.7509 5.47545 6.35511 7.95939 7.02627 10.3523C7.69743 12.7453 10.1814 14.1411 12.5743 13.4699Z M14.1944 19.2472C16.5874 18.5761 17.983 16.0922 17.312 13.6992C16.6408 11.3063 14.1569 9.91048 11.764 10.5816C9.37102 11.2528 7.97523 13.7367 8.64639 16.1297C9.31754 18.5226 11.8015 19.9184 14.1944 19.2472Z M23.8228 16.5461C26.2158 15.8749 27.6116 13.391 26.9404 10.998C26.2693 8.6051 23.7853 7.20931 21.3924 7.88047C18.9994 8.55162 17.6037 11.0356 18.2748 13.4285C18.946 15.8215 21.4299 17.2172 23.8228 16.5461Z M22.2027 10.7687C24.5957 10.0976 25.9915 7.61364 25.3203 5.22069C24.6491 2.82775 22.1652 1.43197 19.7723 2.10312C17.3793 2.77428 15.9835 5.25822 16.6547 7.65117C17.3258 10.0441 19.8098 11.4399 22.2027 10.7687Z"/>
+  </defs>
+
+  <rect width="1200" height="470" rx="30" fill="#F5F7FC"/>
+  <text x="52" y="62" fill="#182033" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="700">Codex 任务状态</text>
+  <text x="52" y="91" fill="#667085" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="16">选择小草、云朵或灯泡，状态会跟随 Codex 任务自动变化</text>
+
+  <g filter="url(#card-shadow)">
+    <rect x="35" y="120" width="350" height="290" rx="24" fill="url(#working-card)"/>
+    <rect x="425" y="120" width="350" height="290" rx="24" fill="#FFF8E9"/>
+    <rect x="815" y="120" width="350" height="290" rx="24" fill="#EEF0F3"/>
+  </g>
+
+  <!-- Working -->
+  <g transform="translate(35 120)">
+    <circle cx="32" cy="34" r="7" fill="#4D6BFF"/>
+    <text x="52" y="42" fill="#20306F" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700">工作中</text>
+    <text x="26" y="72" fill="#5D6B9A" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15">播放动画 · 实时跟随任务</text>
+    <g transform="translate(48 132) scale(1.55)" color="#38A64D" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 19H17" stroke-width="1.25"/>
+      <path d="M10.5 19V8" stroke-width="1.45"/>
+      <path d="M10.5 11C7 11 5.5 9.2 5 6.2C8.2 6.2 10 7.4 10.5 11Z" fill="currentColor" stroke-width="1.1"/>
+      <path d="M10.5 11C14 11 15.5 9.2 16 6.2C12.8 6.2 11 7.4 10.5 11Z" fill="currentColor" stroke-width="1.1"/>
+    </g>
+    <g transform="translate(145 132) scale(1.55)">
+      <use href="#codex-cloud" transform="translate(-7 0)" fill="url(#working-cloud)"/>
+      <rect x="6.3" y="9" width="2.45" height="6.8" rx="1.225" fill="white"/>
+      <rect x="16.5" y="9" width="2.45" height="6.8" rx="1.225" fill="white"/>
+    </g>
+    <g transform="translate(257 133) scale(1.45)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 0C2.686 0 0 2.587 0 5.778C0 7.787 .837 9.412 2.682 10.593V13H9.318V10.593C10.935 9.557 12 7.787 12 5.778C12 2.587 9.314 0 6 0Z" fill="#FFD982" opacity=".66"/>
+      <path d="M3.1 15H8.9M3 17C3 17 4.463 17 5.4 17H9M5 19H7" stroke="#334155" stroke-width="1.15"/>
+      <circle cx="6" cy="6" r="9" stroke="#FFD982" stroke-width=".8" opacity=".35"/>
+    </g>
+    <text x="60" y="252" fill="#53607F" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14">小草</text>
+    <text x="157" y="252" fill="#53607F" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14">云朵</text>
+    <text x="270" y="252" fill="#53607F" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14">灯泡</text>
+  </g>
+
+  <!-- Completed but unseen -->
+  <g transform="translate(425 120)">
+    <circle cx="32" cy="34" r="7" fill="#E4A72C"/>
+    <text x="52" y="42" fill="#674B12" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700">已完成 · 未查看</text>
+    <text x="26" y="72" fill="#92763A" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15">停止动画 · 彩色常亮提醒</text>
+    <g transform="translate(48 132) scale(1.55)" color="#38A64D" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 19H17" stroke-width="1.25"/>
+      <path d="M10.5 19V8" stroke-width="1.45"/>
+      <path d="M10.5 11C7 11 5.5 9.2 5 6.2C8.2 6.2 10 7.4 10.5 11Z" fill="currentColor" stroke-width="1.1"/>
+      <path d="M10.5 11C14 11 15.5 9.2 16 6.2C12.8 6.2 11 7.4 10.5 11Z" fill="currentColor" stroke-width="1.1"/>
+    </g>
+    <g transform="translate(145 132) scale(1.55)">
+      <use href="#codex-cloud" transform="translate(-7 0)" fill="url(#working-cloud)"/>
+      <path d="M6 9L7 11.5L6 14M16 9L15 11.5L16 14" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(257 133) scale(1.45)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 0C2.686 0 0 2.587 0 5.778C0 7.787 .837 9.412 2.682 10.593V13H9.318V10.593C10.935 9.557 12 7.787 12 5.778C12 2.587 9.314 0 6 0Z" fill="#FFD982"/>
+      <path d="M5 12.5V7.5C3.5 7 4 6 4.5 5.5C5 5 5.5 6 6 6C6.5 6 7 5 7.5 5.5C8 6 8.5 7 7 7.5V12.5" stroke="#334155" stroke-width="1.05"/>
+      <path d="M3.1 15H8.9M3 17C3 17 4.463 17 5.4 17H9M5 19H7" stroke="#334155" stroke-width="1.15"/>
+    </g>
+    <text x="60" y="252" fill="#78632F" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14">小草</text>
+    <text x="157" y="252" fill="#78632F" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14">云朵</text>
+    <text x="270" y="252" fill="#78632F" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14">灯泡</text>
+  </g>
+
+  <!-- Idle -->
+  <g transform="translate(815 120)">
+    <circle cx="32" cy="34" r="7" fill="#8C95A4"/>
+    <text x="52" y="42" fill="#3C4655" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700">没有工作</text>
+    <text x="26" y="72" fill="#737D8D" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15">停止动画 · 黑白灰静态</text>
+    <g transform="translate(48 132) scale(1.55)" color="#6B7280" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 19H17" stroke-width="1.25"/>
+      <path d="M10.5 19V8" stroke-width="1.45"/>
+      <path d="M10.5 11C7 11 5.5 9.2 5 6.2C8.2 6.2 10 7.4 10.5 11Z" fill="currentColor" stroke-width="1.1"/>
+      <path d="M10.5 11C14 11 15.5 9.2 16 6.2C12.8 6.2 11 7.4 10.5 11Z" fill="currentColor" stroke-width="1.1"/>
+    </g>
+    <g transform="translate(145 132) scale(1.55)">
+      <use href="#codex-cloud" transform="translate(-7 0)" fill="#4B5563"/>
+      <path d="M6 9L7 11.5L6 14M16 9L15 11.5L16 14" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(257 133) scale(1.45)" stroke="#4B5563" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3.282 13.6V11.192C1.437 10.011 .6 8.387 .6 6.377C.6 3.186 3.286 .6 6.6 .6C9.914 .6 12.6 3.186 12.6 6.377C12.6 8.387 11.535 10.157 9.918 11.192V13.6" stroke-width="1.2"/>
+      <path d="M5.6 13.1V8.1C4.1 7.6 4.6 6.6 5.1 6.1C5.6 5.6 6.1 6.6 6.6 6.6C7.1 6.6 7.6 5.6 8.1 6.1C8.6 6.6 9.1 7.6 7.6 8.1V13.1" stroke-width="1.05"/>
+      <path d="M3.6 15.6H9.6M3.6 17.6H9.6M5.1 19.6H8.1" stroke-width="1.15"/>
+    </g>
+    <text x="60" y="252" fill="#667085" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14">小草</text>
+    <text x="157" y="252" fill="#667085" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14">云朵</text>
+    <text x="270" y="252" fill="#667085" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="14">灯泡</text>
+  </g>
+</svg>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Editable design reference for CodexQuotaBar.
+
+  Open this file in Figma or Inkscape and edit the named groups:
+    face-idle-light   black cloud / white eyes
+    face-idle-dark    white cloud / black eyes
+    face-working      blue-purple cloud / focused eyes
+    task-lamp-idle    hollow bulb / tungsten coil
+    quota-labels      two right-aligned sample rows
+
+  The Swift implementation keeps the animation and state switching; this
+  file is the visual source you can adjust and send back for integration.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="22" viewBox="0 0 86 22">
+  <defs>
+    <linearGradient id="codex-gradient" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#2140F2"/>
+      <stop offset="1" stop-color="#A362E6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Status-bar spacing reference: cloud → quota values → task lamp. -->
+  <g id="face-idle-light" transform="translate(1 2)" fill="#000000">
+    <g id="cloud">
+      <rect x="2.1" y="4.5" width="13.8" height="11.5" rx="4.2"/>
+      <ellipse cx="9.0" cy="5.3" rx="4.2" ry="3.5"/>
+      <ellipse cx="4.5" cy="7.5" rx="3.4" ry="3.5"/>
+      <ellipse cx="3.7" cy="10.6" rx="2.9" ry="3.4"/>
+      <ellipse cx="9.1" cy="14.7" rx="3.3" ry="2.8"/>
+      <ellipse cx="14.3" cy="7.0" rx="3.3" ry="3.55"/>
+      <ellipse cx="15.5" cy="10.1" rx="2.3" ry="3.4"/>
+      <ellipse cx="13.6" cy="14.35" rx="3.1" ry="2.65"/>
+    </g>
+    <g id="eyes" fill="none" stroke="#FFFFFF" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5.6 7.65 L7.6 10.1 L5.6 12.55"/>
+      <path d="M13 7.65 L11 10.1 L13 12.55"/>
+    </g>
+  </g>
+
+  <g id="face-idle-dark" transform="translate(1 2)" display="none" fill="#FFFFFF">
+    <g id="cloud">
+      <rect x="2.1" y="4.5" width="13.8" height="11.5" rx="4.2"/>
+      <ellipse cx="9.0" cy="5.3" rx="4.2" ry="3.5"/>
+      <ellipse cx="4.5" cy="7.5" rx="3.4" ry="3.5"/>
+      <ellipse cx="3.7" cy="10.6" rx="2.9" ry="3.4"/>
+      <ellipse cx="9.1" cy="14.7" rx="3.3" ry="2.8"/>
+      <ellipse cx="14.3" cy="7.0" rx="3.3" ry="3.55"/>
+      <ellipse cx="15.5" cy="10.1" rx="2.3" ry="3.4"/>
+      <ellipse cx="13.6" cy="14.35" rx="3.1" ry="2.65"/>
+    </g>
+    <g id="eyes" fill="none" stroke="#000000" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5.6 7.65 L7.6 10.1 L5.6 12.55"/>
+      <path d="M13 7.65 L11 10.1 L13 12.55"/>
+    </g>
+  </g>
+
+  <g id="face-working" transform="translate(1 2)" display="none">
+    <g id="cloud" fill="url(#codex-gradient)">
+      <rect x="2.1" y="4.5" width="13.8" height="11.5" rx="4.2"/>
+      <ellipse cx="9.0" cy="5.3" rx="4.2" ry="3.5"/>
+      <ellipse cx="4.5" cy="7.5" rx="3.4" ry="3.5"/>
+      <ellipse cx="3.7" cy="10.6" rx="2.9" ry="3.4"/>
+      <ellipse cx="9.1" cy="14.7" rx="3.3" ry="2.8"/>
+      <ellipse cx="14.3" cy="7.0" rx="3.3" ry="3.55"/>
+      <ellipse cx="15.5" cy="10.1" rx="2.3" ry="3.4"/>
+      <ellipse cx="13.6" cy="14.35" rx="3.1" ry="2.65"/>
+    </g>
+    <g id="focused-eyes" fill="#FFFFFF">
+      <rect x="5.375" y="7.65" width="2.45" height="4.9" rx="1.225"/>
+      <rect x="10.775" y="7.65" width="2.45" height="4.9" rx="1.225"/>
+    </g>
+  </g>
+
+  <g id="quota-labels" fill="#000000" font-family="Menlo, SFMono-Regular, monospace" font-size="9" font-weight="600" text-anchor="end">
+    <text x="66" y="9">3h 87%</text>
+    <text x="66" y="19">周 80%</text>
+  </g>
+
+  <g id="task-lamp-idle" transform="translate(69.5 2.0)" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Open neck: the top of the screw base is not part of the bulb path. -->
+    <path id="bulb-outline" stroke-width="1.25" d="M6 16V15C4.2 13.6 3 12.5 3 10.8C3 7.1 5.7 4 9 4s6 3.1 6 6.8c0 1.7-1.2 2.8-3 4.2v1"/>
+    <path id="tungsten-coil" stroke-width="1.05" d="M6.2 10.2C6.8 9.7 6.9 9.6 7.1 9.4C7.4 9.2 7.7 10.6 8 10.2C8.3 9.8 8.5 9 9 9.4C9.5 9.8 9.7 9 10 10.2C10.3 10.6 10.8 9.8 11.2 10.2"/>
+    <path id="lamp-base-top" stroke-width="1.15" d="M6.1 17H11.9"/>
+    <path id="lamp-base-bottom" stroke-width="1.15" d="M6.6 18.2H11.4"/>
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Keyframe sheet for CodexQuotaBar.
+  Each named group is an editable state snapshot:
+    face-idle-open, face-idle-blink, face-working-focus,
+    lamp-idle, sprout-emerge, sprout-full, sprout-drift, sprout-root-fade.
+
+  The Swift code interpolates between these visual states. Edit a group in
+  Figma/Inkscape, export it as SVG, and send the result back for integration.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="90" viewBox="0 0 140 90">
+  <defs>
+    <linearGradient id="working-gradient" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#2140F2"/>
+      <stop offset="1" stop-color="#A362E6"/>
+    </linearGradient>
+    <!-- Cloud silhouette copied from the supplied codex icon.svg. -->
+    <path id="codex-cloud" d="M18.2126 3.57937L13.0132 5.03765C10.7798 5.66407 9.47705 7.98241 10.1035 10.2158L10.9406 13.2006C11.567 15.4341 13.8854 16.7368 16.1188 16.1104L21.3182 14.6521C23.5516 14.0257 24.8543 11.7073 24.2279 9.47393L23.3907 6.4891C22.7643 4.25569 20.446 2.95296 18.2126 3.57937Z M16.5782 9.23162C18.9712 8.56047 20.3669 6.07653 19.6958 3.68358C19.0246 1.29064 16.5407 -0.105142 14.1477 0.566014C11.7548 1.23717 10.359 3.72111 11.0302 6.11406C11.7013 8.507 14.1853 9.90278 16.5782 9.23162Z M19.8189 20.7844C22.2119 20.1132 23.6077 17.6293 22.9365 15.2363C22.2654 12.8434 19.7814 11.4476 17.3885 12.1187C14.9955 12.7899 13.5997 15.2738 14.2709 17.6668C14.9421 20.0597 17.426 21.4555 19.8189 20.7844Z M12.5743 13.4699C14.9673 12.7987 16.363 10.3148 15.6919 7.92187C15.0207 5.52892 12.5368 4.13314 10.1438 4.8043C7.7509 5.47545 6.35511 7.95939 7.02627 10.3523C7.69743 12.7453 10.1814 14.1411 12.5743 13.4699Z M14.1944 19.2472C16.5874 18.5761 17.983 16.0922 17.312 13.6992C16.6408 11.3063 14.1569 9.91048 11.764 10.5816C9.37102 11.2528 7.97523 13.7367 8.64639 16.1297C9.31754 18.5226 11.8015 19.9184 14.1944 19.2472Z M23.8228 16.5461C26.2158 15.8749 27.6116 13.391 26.9404 10.998C26.2693 8.6051 23.7853 7.20931 21.3924 7.88047C18.9994 8.55162 17.6037 11.0356 18.2748 13.4285C18.946 15.8215 21.4299 17.2172 23.8228 16.5461Z M22.2027 10.7687C24.5957 10.0976 25.9915 7.61364 25.3203 5.22069C24.6491 2.82775 22.1652 1.43197 19.7723 2.10312C17.3793 2.77428 15.9835 5.25822 16.6547 7.65117C17.3258 10.0441 19.8098 11.4399 22.2027 10.7687Z"/>
+  </defs>
+
+  <g id="face-idle-open" transform="translate(0 0)">
+    <use href="#codex-cloud" transform="translate(-7 0)" fill="#000000"/>
+    <g id="eyes" transform="translate(-7 0)" fill="none" stroke="#FFFFFF" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M13 9L14 11.5L13 14"/>
+      <path d="M21 9L20 11.5L21 14"/>
+    </g>
+  </g>
+
+  <g id="face-idle-blink" transform="translate(35 0)">
+    <use href="#codex-cloud" transform="translate(-7 0)" fill="#000000"/>
+    <g id="eyes-closed" transform="translate(-7 0)" fill="none" stroke="#FFFFFF" stroke-width="1.95" stroke-linecap="round">
+      <path d="M12 11.5H14"/>
+      <path d="M20 11.5H22"/>
+    </g>
+  </g>
+
+  <g id="face-working-focus" transform="translate(70 0)">
+    <use href="#codex-cloud" transform="translate(-7 0)" fill="url(#working-gradient)"/>
+    <g id="focused-eyes" transform="translate(-7 0)" fill="#FFFFFF">
+      <rect x="12.275" y="9" width="2.45" height="5" rx="1.225"/>
+      <rect x="18.275" y="9" width="2.45" height="5" rx="1.225"/>
+    </g>
+  </g>
+
+  <g id="lamp-idle" transform="translate(105 0)" fill="none" stroke="#000000" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Exact off-state paths from the supplied Frame 18.svg. -->
+    <path id="bulb-outline" stroke-width="1.2" d="M3.2823 13.5996C3.2823 13.5996 3.2823 12.1552 3.2823 11.1922C1.43668 10.0114 0.600098 8.38706 0.600098 6.37739C0.600098 3.18641 3.28639 0.599609 6.6001 0.599609C9.91381 0.599609 12.6001 3.18641 12.6001 6.37739C12.6001 8.38706 11.5346 10.1571 9.91789 11.1922C9.91789 11.8995 9.91789 13.5996 9.91789 13.5996"/>
+    <path id="tungsten-coil" stroke-width="1.05" d="M5.60016 13.099C5.60016 11.599 5.60016 9.59902 5.60016 8.09902C4.10011 7.59961 4.60014 6.59861 5.09987 6.09732C5.60015 5.59857 6.10016 6.59861 6.60017 6.59842C7.10016 6.59861 7.60018 5.59601 8.10017 6.09748C8.60015 6.59857 9.1001 7.59961 7.60016 8.09902C7.60016 9.59902 7.60016 11.599 7.60016 13.099"/>
+    <path id="lamp-base-top" stroke-width="1.15" d="M3.6001 15.5996L9.6001 15.5996"/>
+    <path id="lamp-base-bottom" stroke-width="1.15" d="M3.6001 17.5996C5.6001 17.5996 7.6001 17.5996 9.6001 17.5996M5.1001 19.5996H8.1001"/>
+  </g>
+
+  <g id="sprout-emerge" transform="translate(0 35)" fill="none" stroke="#38A64D" stroke-linecap="round" stroke-linejoin="round">
+    <path id="ground" stroke-width="1.25" d="M4 19H17"/>
+    <path id="stem" stroke-width="1.45" d="M10.5 19V9"/>
+  </g>
+
+  <g id="sprout-full" transform="translate(35 35)" fill="none" stroke="#38A64D" stroke-linecap="round" stroke-linejoin="round">
+    <path id="ground" stroke-width="1.25" d="M4 19H17"/>
+    <path id="stem" stroke-width="1.45" d="M10.5 19V8"/>
+    <path id="left-leaf" stroke-width="1.35" d="M10.5 11C7 11 5.5 9.2 5 6.2C8.2 6.2 10 7.4 10.5 11Z"/>
+    <path id="right-leaf" stroke-width="1.35" d="M10.5 11C14 11 15.5 9.2 16 6.2C12.8 6.2 11 7.4 10.5 11Z"/>
+  </g>
+
+  <g id="sprout-drift" transform="translate(70 35)" fill="none" stroke="#38A64D" stroke-linecap="round" stroke-linejoin="round">
+    <path id="ground" stroke-width="1.25" d="M4 19H17"/>
+    <path id="stem" stroke-width="1.45" d="M10.5 19V8"/>
+    <path id="left-leaf" stroke-width="1.35" opacity="0.75" transform="translate(-3 -2)" d="M10.5 11C7 11 5.5 9.2 5 6.2C8.2 6.2 10 7.4 10.5 11Z"/>
+    <path id="right-leaf" stroke-width="1.35" opacity="0.75" transform="translate(3 -2)" d="M10.5 11C14 11 15.5 9.2 16 6.2C12.8 6.2 11 7.4 10.5 11Z"/>
+  </g>
+
+  <g id="sprout-root-fade" transform="translate(105 35)" fill="none" stroke="#38A64D" stroke-linecap="round" stroke-linejoin="round">
+    <path id="ground" stroke-width="1.25" d="M4 19H17"/>
+    <!-- Upper stem remains while the lower section trims away upward. -->
+    <path id="stem-upper" stroke-width="1.45" opacity="0.7" d="M10.5 13V8"/>
+    <path id="left-leaf" stroke-width="1.35" opacity="0.12" transform="translate(-4 -3)" d="M10.5 11C7 11 5.5 9.2 5 6.2C8.2 6.2 10 7.4 10.5 11Z"/>
+    <path id="right-leaf" stroke-width="1.35" opacity="0.12" transform="translate(4 -3)" d="M10.5 11C14 11 15.5 9.2 16 6.2C12.8 6.2 11 7.4 10.5 11Z"/>
+  </g>
+</svg>

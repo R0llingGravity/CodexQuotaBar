@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Exported from the user's supplied Frame 19.svg. -->
+<svg width="12" height="20" viewBox="0 0 12 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="lamp-lit" stroke-linecap="round" stroke-linejoin="round">
+    <path id="lamp-base-top" d="M3.1001 15H8.9001" stroke="#1B1B1D" stroke-width="1.15"/>
+    <path id="lamp-base-bottom" d="M3 17C3 17 4.4627 17 5.3999 17C6.3372 17 9 17 9 17M5 19H7" stroke="#1B1B1D" stroke-width="1.15"/>
+    <path id="bulb-fill" d="M6 0C2.68629 0 0 2.5868 0 5.77778C0 7.78745 0.836579 9.4118 2.6822 10.5926V13H9.31779V10.5926C10.9345 9.55748 12 7.78745 12 5.77778C12 2.5868 9.31371 0 6 0Z" fill="#FFD982"/>
+    <path id="tungsten-coil" d="M5.00007 12.4994C5.00006 10.9994 5.00006 8.99941 5.00006 7.49941C3.50001 7 4.00004 5.999 4.49977 5.49771C5.00005 4.99896 5.50006 5.999 6.00007 5.99881C6.50006 5.999 7.00009 4.9964 7.50007 5.49787C8.00005 5.99896 8.5 7 7.00006 7.49941C7.00006 8.99941 7.00006 10.9994 7.00007 12.4994" stroke="#1B1B1D" stroke-width="1.05"/>
+  </g>
+</svg>

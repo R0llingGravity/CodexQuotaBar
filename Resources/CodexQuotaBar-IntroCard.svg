@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Portrait 3:4 share card focused on the sprout indicator. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" fill="none">
+  <defs>
+    <linearGradient id="page-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10162A"/>
+      <stop offset="0.52" stop-color="#1F2B5A"/>
+      <stop offset="1" stop-color="#4A2A68"/>
+    </linearGradient>
+    <linearGradient id="sprout-green" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#258C49"/>
+      <stop offset="1" stop-color="#72D48B"/>
+    </linearGradient>
+    <linearGradient id="quota-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EEF2FF"/>
+      <stop offset="1" stop-color="#F6F3FF"/>
+    </linearGradient>
+    <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="25" stdDeviation="28" flood-color="#050817" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1600" rx="54" fill="url(#page-bg)"/>
+  <circle cx="1080" cy="90" r="230" fill="#91A0FF" opacity="0.10"/>
+  <circle cx="65" cy="1510" r="270" fill="#59C88D" opacity="0.09"/>
+
+  <g filter="url(#card-shadow)">
+    <rect x="50" y="46" width="1100" height="1508" rx="42" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Header -->
+  <g transform="translate(104 108)">
+    <circle cx="20" cy="28" r="13" fill="#38A64D"/>
+    <text x="52" y="42" fill="#111827" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="42" font-weight="700">Codex 用量状态栏</text>
+    <text x="0" y="92" fill="#667085" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="21">一眼看懂额度，随时知道 Codex 是否还在工作</text>
+  </g>
+
+  <!-- Hero + sprout states: kept together so the indicator and its meaning read as one module. -->
+  <rect x="104" y="260" width="992" height="560" rx="30" fill="#F2FBF4" stroke="#D5EFDC" stroke-width="2"/>
+  <g transform="translate(180 302) scale(4.8)" color="#38A64D" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 19H17" stroke-width="1.25"/>
+    <path d="M10.5 19V8" stroke-width="1.45"/>
+    <path d="M10.5 11C7 11 5.5 9.2 5 6.2C8.2 6.2 10 7.4 10.5 11Z" fill="currentColor" stroke-width="1.1"/>
+    <path d="M10.5 11C14 11 15.5 9.2 16 6.2C12.8 6.2 11 7.4 10.5 11Z" fill="currentColor" stroke-width="1.1"/>
+  </g>
+  <text x="470" y="350" fill="#1E6B39" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="700">小草指示器</text>
+  <text x="470" y="393" fill="#4B8060" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="22">默认图标 · 任务状态一目了然</text>
+  <rect x="470" y="430" width="560" height="64" rx="20" fill="#FFFFFF"/>
+  <text x="750" y="470" text-anchor="middle" fill="#2D8148" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="600">本地读取 · 不保存密钥 · 登录后自动启动</text>
+
+  <text x="104" y="545" fill="#1E6B39" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="23" font-weight="700">小草的三个状态</text>
+  <g transform="translate(104 570)" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">
+    <rect width="992" height="70" rx="18" fill="#EAF8EE"/>
+    <g transform="translate(30 10) scale(1.5)" color="#38A64D" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 19H17M10.5 19V8" stroke-width="1.25"/>
+      <path d="M10.5 11C7 11 5.5 9.2 5 6.2C8.2 6.2 10 7.4 10.5 11Z" fill="currentColor" stroke-width="1.1"/>
+      <path d="M10.5 11C14 11 15.5 9.2 16 6.2C12.8 6.2 11 7.4 10.5 11Z" fill="currentColor" stroke-width="1.1"/>
+    </g>
+    <text x="100" y="31" fill="#216D39" font-size="20" font-weight="700">工作中</text>
+    <text x="100" y="54" fill="#5A8667" font-size="17">绿色生长动画，任务开始后快速响应</text>
+  </g>
+  <g transform="translate(104 650)" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">
+    <rect width="992" height="70" rx="18" fill="#FFF7E6"/>
+    <g transform="translate(30 10) scale(1.5)" color="#38A64D" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 19H17M10.5 19V8" stroke-width="1.25"/>
+      <path d="M10.5 11C7 11 5.5 9.2 5 6.2C8.2 6.2 10 7.4 10.5 11Z" fill="currentColor" stroke-width="1.1"/>
+      <path d="M10.5 11C14 11 15.5 9.2 16 6.2C12.8 6.2 11 7.4 10.5 11Z" fill="currentColor" stroke-width="1.1"/>
+    </g>
+    <text x="100" y="31" fill="#7A5A1D" font-size="20" font-weight="700">完成但未查看</text>
+    <text x="100" y="54" fill="#967A43" font-size="17">停止动画，保持绿色常亮提醒你回来查看</text>
+  </g>
+  <g transform="translate(104 730)" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif">
+    <rect width="992" height="70" rx="18" fill="#F0F2F5"/>
+    <g transform="translate(30 10) scale(1.5)" color="#6B7280" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 19H17M10.5 19V8" stroke-width="1.25"/>
+      <path d="M10.5 11C7 11 5.5 9.2 5 6.2C8.2 6.2 10 7.4 10.5 11Z" fill="currentColor" stroke-width="1.1"/>
+      <path d="M10.5 11C14 11 15.5 9.2 16 6.2C12.8 6.2 11 7.4 10.5 11Z" fill="currentColor" stroke-width="1.1"/>
+    </g>
+    <text x="100" y="31" fill="#465162" font-size="20" font-weight="700">没有工作</text>
+    <text x="100" y="54" fill="#727D8D" font-size="17">停止动画，保持黑白灰静态</text>
+  </g>
+
+  <!-- Quota section -->
+  <text x="104" y="880" fill="#111827" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="28" font-weight="700">额度与重置时间</text>
+  <text x="104" y="918" fill="#667085" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="19">上下两行显示真实剩余百分比和动态倒计时</text>
+  <g transform="translate(104 958)">
+    <rect width="992" height="150" rx="25" fill="url(#quota-blue)"/>
+    <text x="38" y="56" fill="#5369D7" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="700">5 小时</text>
+    <text x="945" y="60" text-anchor="end" fill="#25377B" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="38" font-weight="700">3h 86%</text>
+    <line x1="38" y1="78" x2="954" y2="78" stroke="#DCE3FF" stroke-width="2"/>
+    <text x="38" y="119" fill="#7380A9" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18">重置倒计时会自动变成 3h、12m 或 7d</text>
+  </g>
+  <g transform="translate(104 1126)">
+    <rect width="992" height="150" rx="25" fill="#F7F3FF"/>
+    <text x="38" y="56" fill="#845AC4" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="700">7 天</text>
+    <text x="945" y="60" text-anchor="end" fill="#5F3D9A" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="38" font-weight="700">6d 74%</text>
+    <line x1="38" y1="78" x2="954" y2="78" stroke="#E9DFFF" stroke-width="2"/>
+    <text x="38" y="119" fill="#8E7AAA" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18">显示实际剩余天数，不固定写成“周”</text>
+  </g>
+
+  <!-- Sync note -->
+  <rect x="104" y="1320" width="992" height="70" rx="20" fill="#F8FAFC"/>
+  <text x="130" y="1363" fill="#526174" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="18">本地事件日志同步任务状态 · 打开菜单时立即刷新额度</text>
+
+  <!-- Footer -->
+  <line x1="104" y1="1490" x2="1096" y2="1490" stroke="#E8EBF1" stroke-width="2"/>
+  <text x="104" y="1525" fill="#4B5565" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="17">左键打开 Codex</text>
+  <text x="440" y="1525" fill="#4B5565" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="17">右键查看详细用量</text>
+  <text x="1096" y="1525" text-anchor="end" fill="#8A93A3" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15">macOS 13+ · Apple Silicon / Intel</text>
+</svg>

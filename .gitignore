@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+.build/
+build/
+dist/
+node_modules/
+node_modules.bak/
+venv/
+.venv/
+.cache/
+*.log
+database.db
+release/
