@@ -12,7 +12,7 @@ final class CodexAppServerClient: @unchecked Sendable {
     var onTaskActivity: ((TaskActivitySnapshot) -> Void)?
 
     private let queue = DispatchQueue(
-        label: "com.justm.CodexQuotaBar.app-server",
+        label: "io.github.r0llinggravity.CodexQuotaBar.app-server",
         qos: .utility
     )
     private var process: Process?
